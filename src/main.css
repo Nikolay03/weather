@@ -1,0 +1,36 @@
+
+:root {
+    --font-primary: 'Inter';
+    --main-color: #F1F2F6;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+}
+
+* {
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+    font-family: var(--font-primary), serif;
+}
+
+button,
+input,
+select,
+textarea {
+    border: none;
+    outline: none;
+}
+::-webkit-scrollbar-track {
+    -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3) !important;
+    background-color: #4243FF1F !important;
+}
+
+
+::-webkit-scrollbar-thumb {
+    background-color: #272780 !important;
+}
