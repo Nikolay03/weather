@@ -42,7 +42,6 @@ const Button = styled(Box)`
   display: flex;
   align-items: center;
   justify-content: center;
-
   background: #e1f5fe;
   border: none;
   cursor: pointer;
